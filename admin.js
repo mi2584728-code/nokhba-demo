@@ -5,7 +5,7 @@ const attendance={pending:'الحضور لسه متسجلش',present:'حاضر',
 const available=s=>s.active&&grp(s.groupId)?.active&&(s.date>state.today||(s.date===state.today&&s.time>state.clock))&&activeCount(s.id)<s.capacity;
 const plus=(d,k)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+k);return x.toISOString().slice(0,10)};
 const span=(v,cl='muted')=>E('p',{class:cl},v);
-const codeEl=v=>E('bdi',{class:'code-inline'},arabic(v));
+const codeEl=v=>E('bdi',{class:'code-inline'},v);
 const groupValues=()=>state.groups.map(g=>[g.id,g.name]);
 const sortedSlots=()=>[...state.slots].sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
 const phoneText=b=>b.sample?'رقم تجريبي':arabic(b.phone);
