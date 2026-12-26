@@ -1,0 +1,12 @@
+'use strict';
+const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>Array.from(root.querySelectorAll(s));
+const nf=new Intl.NumberFormat('ar-EG'), num=x=>nf.format(x), arabic=x=>String(x??'').replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const df=new Intl.DateTimeFormat('ar-EG',{weekday:'long',day:'numeric',month:'long',timeZone:'Africa/Cairo'});
+const tf=new Intl.DateTimeFormat('ar-EG',{hour:'numeric',minute:'2-digit',timeZone:'UTC'});
+const day=x=>df.format(new Date(x+'T12:00:00Z')), tm=x=>tf.format(new Date('2026-01-01T'+x+':00Z'));
+const E=(tag,props={},...children)=>{const node=document.createElement(tag);for(const [k,v] of Object.entries(props)){if(k==='class')node.className=v;else if(k==='click')node.onclick=v;else if(v!==false&&v!=null)node.setAttribute(k,v===true?'':v)}for(const x of children.flat())if(x!=null)node.append(x instanceof Node?x:document.createTextNode(x));return node};
+const btn=(text,click,kind='ghost')=>E('button',{class:'btn '+kind,type:'button',click},text);
+const stat=(value,title)=>E('div',{class:'stat'},E('b',{},num(value)),E('span',{},title));
+const empty=(text)=>E('p',{class:'empty panel muted'},text);
+const api=(path,data)=>window.LocalAPI.request(path,data);
+const setOptions=(sel,values,all)=>{const prev=sel.value;sel.replaceChildren(...(all==null?[]:[E('option',{value:''},all)]),...values.map(([v,t])=>E('option',{value:v},t)));if(values.some(([v])=>v===prev))sel.value=prev};

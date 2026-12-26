@@ -1,0 +1,871 @@
+{
+  "demo": true,
+  "today": "2026-12-26",
+  "week": "2026-12-26",
+  "clock": "19:17",
+  "groups": [
+    {
+      "id": "g1",
+      "name": "رياضيات · أولى ثانوي",
+      "room": "قاعة ١",
+      "grade": "أولى ثانوي",
+      "active": true,
+      "subject": "الرياضيات",
+      "teacher": "أ. عمر الشناوي",
+      "capacity": 12
+    },
+    {
+      "id": "g2",
+      "name": "برمجة · أولى ثانوي",
+      "room": "معمل ٢",
+      "grade": "أولى ثانوي",
+      "active": true,
+      "subject": "البرمجة",
+      "teacher": "أ. مريم عادل",
+      "capacity": 10
+    },
+    {
+      "id": "g3",
+      "name": "إنجليزي · تانية إعدادي",
+      "room": "قاعة ٣",
+      "grade": "تانية إعدادي",
+      "active": true,
+      "subject": "اللغة الإنجليزية",
+      "teacher": "أ. سلمى مصطفى",
+      "capacity": 12
+    },
+    {
+      "id": "g4",
+      "name": "عربي · تالتة إعدادي",
+      "room": "قاعة ٢",
+      "grade": "تالتة إعدادي",
+      "active": true,
+      "subject": "اللغة العربية",
+      "teacher": "أ. أحمد شريف",
+      "capacity": 12
+    },
+    {
+      "id": "6af9e1521eb69de40dec",
+      "name": "علوم · تجربة الإدارة",
+      "room": "قاعة تجربة معدلة",
+      "grade": "أولى إعدادي",
+      "active": false,
+      "subject": "العلوم",
+      "teacher": "أ. منى حسن",
+      "capacity": 12
+    },
+    {
+      "id": "26027a6461a4c171b1cd",
+      "name": "تجربة الجدول ألف حي أساس",
+      "room": "قاعة تجربة جدول ألف ١",
+      "grade": "أولى إعدادى",
+      "active": false,
+      "subject": "علوم",
+      "teacher": "أ. تجريبي جدول ألف",
+      "capacity": 12
+    },
+    {
+      "id": "7adbec160f94f0af690b",
+      "name": "تجربة الجدول ألف حي مدرس",
+      "room": "قاعة تجربة جدول ألف ٢",
+      "grade": "أولى إعدادى",
+      "active": false,
+      "subject": "علوم",
+      "teacher": "أ. تجريبي جدول ألف",
+      "capacity": 12
+    },
+    {
+      "id": "55d923ddcdaed552059a",
+      "name": "تجربة الجدول ألف حي قاعة",
+      "room": "قاعة تجربة جدول ألف 1",
+      "grade": "أولى إعدادى",
+      "active": true,
+      "subject": "علوم",
+      "teacher": "أ. تجريبي جدول ألف منتدب",
+      "capacity": 12
+    }
+  ],
+  "slots": [
+    {
+      "id": "s0-0",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-2",
+      "date": "2026-12-15",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-5",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-8",
+      "date": "2026-12-21",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-12",
+      "date": "2026-12-25",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-16",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s0-20",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12
+    },
+    {
+      "id": "s1-0",
+      "date": "2026-12-13",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-2",
+      "date": "2026-12-16",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-5",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-8",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-12",
+      "date": "2026-12-26",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-16",
+      "date": "2026-12-30",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s1-20",
+      "date": "2027-01-03",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10
+    },
+    {
+      "id": "s2-0",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-2",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-5",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-8",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-12",
+      "date": "2026-12-25",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-16",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s2-20",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12
+    },
+    {
+      "id": "s3-0",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-2",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-5",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-8",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-12",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-16",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "s3-20",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12
+    },
+    {
+      "id": "5b79e50972469d27938c",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "active": false,
+      "groupId": "6af9e1521eb69de40dec",
+      "capacity": 12
+    },
+    {
+      "id": "ec5757d91a11a5d258b6",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "active": true,
+      "groupId": "26027a6461a4c171b1cd",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "0effc117549beba4b92e",
+      "date": "2026-12-15",
+      "time": "13:00",
+      "active": true,
+      "series": "3144cc632533b40f8a2a",
+      "groupId": "55d923ddcdaed552059a",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "42eec18ea56878de510b",
+      "date": "2026-12-22",
+      "time": "13:00",
+      "active": true,
+      "series": "3144cc632533b40f8a2a",
+      "groupId": "55d923ddcdaed552059a",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "893f424f2552c709fba9",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "active": true,
+      "series": "3144cc632533b40f8a2a",
+      "groupId": "55d923ddcdaed552059a",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g1-9",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g1-12",
+      "date": "2026-12-27",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g1-15",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-0",
+      "date": "2026-12-15",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-3",
+      "date": "2026-12-18",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-6",
+      "date": "2026-12-21",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-9",
+      "date": "2026-12-24",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-12",
+      "date": "2026-12-27",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g2-18",
+      "date": "2027-01-02",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g3-9",
+      "date": "2026-12-24",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g3-12",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g3-15",
+      "date": "2026-12-30",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-0",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-3",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-6",
+      "date": "2026-12-21",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-9",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-12",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-15-g4-18",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-0",
+      "date": "2026-12-26",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-6",
+      "date": "2027-01-01",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-9",
+      "date": "2027-01-04",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-12",
+      "date": "2027-01-07",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-15",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g1-18",
+      "date": "2027-01-13",
+      "time": "16:00",
+      "active": true,
+      "groupId": "g1",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-3",
+      "date": "2026-12-29",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-6",
+      "date": "2027-01-01",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-9",
+      "date": "2027-01-04",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-12",
+      "date": "2027-01-07",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-15",
+      "date": "2027-01-10",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g2-18",
+      "date": "2027-01-13",
+      "time": "17:30",
+      "active": true,
+      "groupId": "g2",
+      "capacity": 10,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-0",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-6",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-9",
+      "date": "2027-01-04",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-12",
+      "date": "2027-01-07",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-15",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g3-18",
+      "date": "2027-01-13",
+      "time": "15:00",
+      "active": true,
+      "groupId": "g3",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-3",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-6",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-9",
+      "date": "2027-01-04",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-12",
+      "date": "2027-01-07",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-15",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    },
+    {
+      "id": "demo-2026-12-26-g4-18",
+      "date": "2027-01-13",
+      "time": "18:00",
+      "active": true,
+      "groupId": "g4",
+      "capacity": 12,
+      "duration": 60
+    }
+  ],
+  "bookings": [
+    {
+      "id": "27968eaea2a4f1c18613",
+      "slotId": "s0-0",
+      "name": "ليلى حسام",
+      "phone": "",
+      "code": "7EJQ62",
+      "status": "confirmed",
+      "attendance": "present",
+      "sample": true
+    },
+    {
+      "id": "52f6c3485d99fcaef5d2",
+      "slotId": "s1-0",
+      "name": "آدم خالد",
+      "phone": "",
+      "code": "DQNZPX",
+      "status": "confirmed",
+      "attendance": "absent",
+      "sample": true
+    },
+    {
+      "id": "aa932dfafa8a98906bef",
+      "slotId": "s2-0",
+      "name": "سلمى طارق",
+      "phone": "",
+      "code": "295E65",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "43abdca41e25bd5f164e",
+      "slotId": "s3-0",
+      "name": "يوسف شريف",
+      "phone": "",
+      "code": "QYNR7X",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "6796034b62750767503e",
+      "slotId": "s0-0",
+      "name": "ملك عادل",
+      "phone": "",
+      "code": "8LCF6Y",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "ce45654706ca66f94ac3",
+      "slotId": "s1-0",
+      "name": "عمر كريم",
+      "phone": "",
+      "code": "JBTQC4",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "537f0d74f36d0af0333b",
+      "slotId": "s2-2",
+      "name": "نور محمود",
+      "phone": "",
+      "code": "49VRKV",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "f2dc2d2c23083a04c2e8",
+      "slotId": "s3-2",
+      "name": "فريدة أحمد",
+      "phone": "",
+      "code": "KPEDSB",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "bc9d3336cc5cdcabe2a3",
+      "slotId": "s0-2",
+      "name": "سيف وائل",
+      "phone": "",
+      "code": "2T9KLW",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "c02ccbb5a394e90b26de",
+      "slotId": "s1-2",
+      "name": "ريم إبراهيم",
+      "phone": "",
+      "code": "698GSX",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "24554949a09a8cbc0690",
+      "slotId": "s2-0",
+      "name": "مريم حسن (تجربة)",
+      "phone": "",
+      "code": "6LANL4",
+      "status": "cancelled",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "6de4a5d2abb0ec6e886b",
+      "slotId": "demo-2026-12-15-g2-0",
+      "name": "مريم حسن (تجربة)",
+      "phone": "",
+      "code": "YELT67",
+      "status": "confirmed",
+      "attendance": "pending",
+      "sample": true
+    },
+    {
+      "id": "093c64679a3c3a58f857",
+      "slotId": "demo-2026-12-15-g1-12",
+      "name": "مريم حسن (تجربة)",
+      "phone": "",
+      "code": "M7X8XF",
+      "status": "cancelled",
+      "attendance": "pending",
+      "sample": true
+    }
+  ]
+}
